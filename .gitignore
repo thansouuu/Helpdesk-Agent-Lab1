@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+# tài liệu demo của giảng viên, không thuộc repo bài nộp
+demo_agentic_engineering/
